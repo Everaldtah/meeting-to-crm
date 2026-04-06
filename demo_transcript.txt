@@ -1,0 +1,69 @@
+Sales Discovery Call — Meridian Logistics Solutions
+Date: April 6, 2026
+Participants: Sarah Chen (Account Executive, NovaPulse Software), Derek Holt (VP of Operations, Meridian Logistics Solutions)
+Duration: 42 minutes
+
+---
+
+Sarah Chen: Thanks for making time today, Derek. Really looking forward to learning more about what's going on at Meridian. Before I dive in, do you want me to record this call for our notes?
+
+Derek Holt: Sure, no problem. We actually struggle with that ourselves — getting notes out of calls and into our CRM. Half the time it just doesn't happen.
+
+Sarah: Ha, well you might love what we're building then. Okay, so to kick things off — can you give me a bit of context on your role and what your team is responsible for?
+
+Derek: Yeah, absolutely. So I'm VP of Ops. I oversee our field operations, dispatch, and our carrier relationships. We're about 220 people, mostly logistics coordinators and fleet managers spread across seven regional hubs. We do a lot of last-mile delivery for e-commerce brands — fashion, electronics, that sort of thing.
+
+Sarah: Got it. And what's the primary reason you took this call today? What's top of mind for you right now?
+
+Derek: Honestly, a few things are killing us. Our biggest headache is our carrier tracking system. We're using a patchwork of three different tools — one our parent company gave us, one our IT team built in-house, and then we're paying for a third-party integration layer just to make them talk to each other. It's an absolute mess. Drivers are logging location updates manually in some cases. We had two major incidents last quarter where we couldn't find a truck in real time.
+
+Sarah: Wow, that sounds stressful. What was the impact of those incidents?
+
+Derek: One of them caused us to miss an SLA with a big fashion retailer — Volta Apparel, you may have heard of them. We lost a $380,000 contract renewal over it. The other one was a near-miss but it scared us enough that our CEO is now personally pushing us to fix our ops stack before summer peak season.
+
+Sarah: I can imagine. So there's real urgency here — you mentioned summer peak?
+
+Derek: Yeah, our peak is June through August. We need anything new fully operational by end of May at the latest. So we're looking at maybe 7 to 8 weeks to get something stood up. That's tight.
+
+Sarah: Understood. Who else is involved in evaluating solutions? Is there a technical team or procurement team?
+
+Derek: Our CTO, Priya Anand, will be involved in any final decision. She's skeptical of adding more vendor dependencies, so we'll need a strong technical case. And then procurement gets involved once we're past the shortlist stage — they'll want a security review and a master services agreement. Right now it's really just me doing the initial discovery.
+
+Sarah: Makes sense. What does your current tech stack look like, and are there any systems we'd need to integrate with?
+
+Derek: We're running SAP for ERP, and we just migrated to Salesforce last year for our CRM — still not fully adopted, by the way. Our dispatch system is a legacy on-prem thing called FleetDirector. We've been told by the vendor it's end-of-life in 18 months. We're also evaluating whether to replace that at the same time or in a separate phase.
+
+Sarah: That's helpful context. Have you been looking at other vendors for the tracking and ops piece?
+
+Derek: Yeah, we've had demos from FourKites and Project44. Both are solid products — honestly FourKites is our frontrunner right now if I'm being transparent. They have deeper carrier network integrations than anything else we've seen. The thing we're worried about is their pricing model — it scales per carrier and per shipment, and with our volume, the estimate they gave us came out to around $28,000 a month. That's more than we budgeted.
+
+Sarah: What's the budget you're working with for this?
+
+Derek: We were thinking somewhere in the $10,000 to $18,000 a month range for a full solution. There's some flexibility if the ROI case is rock solid — our CFO said she'd consider up to $22k if we can demonstrate we'll recover that lost contract revenue within 12 months. But $28k is a tough sell.
+
+Sarah: That's helpful, thank you for being upfront about that. What would success look like for you in the first 90 days after go-live?
+
+Derek: Real-time visibility on every shipment without manual driver input. The ops team should be able to open a dashboard and see exactly where every carrier is. And ideally, automatic SLA breach alerts — we want to know before the customer does. If we can do that and prove we're hitting 99% on-time by end of Q3, that's the win.
+
+Sarah: Love it. Clear metrics. One more question — how are decisions typically made at Meridian for this kind of investment?
+
+Derek: It's me and Priya making the recommendation to our CEO, James Whitfield. He's involved in anything over $100k annually. Procurement usually takes two to three weeks once we're aligned internally. The whole thing from shortlist to signature can be four to six weeks.
+
+Sarah: Perfect. So here's what I'd love to do as next steps: I'll send you our carrier integration spec sheet today and a comparison document against FourKites. Then I'd like to set up a technical deep-dive with your CTO Priya — probably 45 minutes — so she can ask us the hard infrastructure questions. Does that sound reasonable?
+
+Derek: That works. Priya is pretty booked but she opens up a bit on Thursdays. I'll send you her calendar link.
+
+Sarah: Great. And I'll have our solutions engineer Alex put together a preliminary pricing model based on your volume — I want to come in under that $22k ceiling with a clear ROI story before we go to Priya.
+
+Derek: Honestly if you can do that, I think we'll have a real conversation. The FourKites price was the main blocker. Oh — one other thing. We've also been using Samsara for fleet telematics. Any integration there?
+
+Sarah: Yes, we have a native Samsara integration. I'll include that in the spec sheet.
+
+Derek: Perfect. My direct line is 617-882-4401 and my email is derek.holt@meridianlogistics.com. Feel free to reach out directly if anything comes up.
+
+Sarah: Will do. Thanks so much for your time today, Derek. Really informative call.
+
+Derek: Likewise. Talk soon.
+
+---
+[End of transcript]
